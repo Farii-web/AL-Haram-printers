@@ -1,0 +1,6 @@
+{
+  "name": "Al-Haram Digital Flex Printers",
+  "description": "Commercial digital flex, visiting cards, wedding cards, packaging boxes, promotional pens, and offset printing shop at 3 Press Market, Aminpur Bazar, Clock Tower, Faisalabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
