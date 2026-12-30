@@ -11,7 +11,6 @@ const NAV_ITEMS: { id: ViewName; label: string }[] = [
   { id: 'machines', label: 'Machines' },
   { id: 'track', label: 'Track' },
   { id: 'location', label: 'Location' },
-  { id: 'admin', label: 'Admin' },
 ];
 
 export const Navbar: React.FC = () => {
@@ -76,8 +75,8 @@ export const Navbar: React.FC = () => {
           </span>
         </button>
 
-        {/* Zone 2: 6 concise single-line text nav links */}
-        <nav className="hidden md:flex items-center gap-6" aria-label="Primary navigation">
+        {/* Zone 2: 5 concise single-line text nav links */}
+        <nav className="hidden md:flex items-center gap-7" aria-label="Primary navigation">
           {NAV_ITEMS.map((item) => {
             const active = view === item.id;
             return (

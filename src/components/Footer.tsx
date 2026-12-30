@@ -45,11 +45,6 @@ export const Footer: React.FC = () => {
                   Customer Reviews
                 </button>
               </li>
-              <li>
-                <button onClick={() => setView('admin')} className="hover:text-white transition-colors">
-                  Shop Admin Panel
-                </button>
-              </li>
             </ul>
           </div>
 

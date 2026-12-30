@@ -4,8 +4,7 @@ export type ViewName =
   | 'machines'
   | 'track'
   | 'reviews'
-  | 'location'
-  | 'admin';
+  | 'location';
 
 export type ProductCategory =
   | 'all'

@@ -1,7 +1,6 @@
 import React from 'react';
 import { AnimatePresence, motion, MotionConfig } from 'framer-motion';
 import { MessageCircle } from 'lucide-react';
-import { AdminView } from './components/AdminView';
 import { BookingModal } from './components/BookingModal';
 import { CartCheckoutDrawer } from './components/CartCheckoutDrawer';
 import { Footer } from './components/Footer';
@@ -37,7 +36,6 @@ const AppShell: React.FC = () => {
             {view === 'track' && <TrackOrderView />}
             {view === 'reviews' && <ReviewsView />}
             {view === 'location' && <LocationView />}
-            {view === 'admin' && <AdminView />}
           </motion.div>
         </AnimatePresence>
       </main>

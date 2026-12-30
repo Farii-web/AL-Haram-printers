@@ -14,7 +14,6 @@ export const SHOP_INFO = {
   landline: '041-2644666',
   hours: 'Mon – Sat · 9:30 AM – 9:30 PM',
   sundayHours: 'Sunday · By Urgent Appointment',
-  adminPin: '7860',
   freeDeliveryThreshold: 5000,
   deliveryFee: 250,
   mapsUrl:
